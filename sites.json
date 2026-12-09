@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "alder-yard",
+    "built": true,
+    "key": {
+      "Site type": "P2 charging site",
+      "Site access": "Driveway on the west side",
+      "Milestone": "Construction complete",
+      "Surface": "Asphalt access and concrete equipment pad",
+      "Drainage": "Runoff flows to the landscaped swale",
+      "Closeout": "As-built drawings pending upload",
+      "Utility service": "Example dedicated service",
+      "Distribution": "Outdoor service panel and dock feeders",
+      "Verification": "Commissioning record pending upload"
+    },
+    "streetAddress": "100 Sample Lane",
+    "cityState": "Alder Crossing",
+    "example": true
+  },
+  {
+    "slug": "juniper-point",
+    "built": false,
+    "key": {
+      "Site type": "Proposed P2 charging site",
+      "Site access": "Shared drive on the south side",
+      "Milestone": "Concept layout in review",
+      "Surface": "Gravel staging area and proposed concrete pad",
+      "Drainage": "Confirm grading and runoff at survey",
+      "Permitting": "Civil permit package pending",
+      "Utility service": "Service availability pending",
+      "Distribution": "Proposed underground conduit to pad",
+      "Verification": "Confirm utility connection and load"
+    },
+    "streetAddress": "240 Example Avenue",
+    "cityState": "Juniper Flats",
+    "example": true
+  },
+  {
+    "slug": "cedar-creek",
+    "built": true,
+    "key": {
+      "Site type": "P2 charging site",
+      "Site access": "Paved drive on the east side",
+      "Milestone": "Construction complete",
+      "Surface": "Concrete pad with paved service access",
+      "Drainage": "Runoff routed to a roadside swale",
+      "Closeout": "Final civil inspection recorded in this example",
+      "Utility service": "Example connection from east frontage",
+      "Distribution": "Exterior disconnect and buried feeders",
+      "Verification": "Panel schedule pending upload"
+    },
+    "streetAddress": "380 Placeholder Court",
+    "cityState": "Cedar Basin",
+    "example": true
+  },
+  {
+    "slug": "mesa-ridge",
+    "built": false,
+    "key": {
+      "Site type": "Proposed P2 charging site",
+      "Site access": "Private gravel drive on the north side",
+      "Milestone": "Site screening underway",
+      "Surface": "Undeveloped lot with a gravel entry",
+      "Drainage": "Survey needed to confirm flow paths",
+      "Permitting": "Land-use review pending",
+      "Utility service": "Utility provider and capacity pending",
+      "Distribution": "Service route to be determined",
+      "Verification": "Electrical design pending site survey"
+    },
+    "streetAddress": "520 Demo Road",
+    "cityState": "Mesa Hollow",
+    "example": true
+  }
+]
